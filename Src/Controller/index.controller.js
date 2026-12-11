@@ -5,7 +5,7 @@ exports.uploadContactByUser = async(req , res ) =>{
     try{
         const {contact_name,contact_mobileno,contact_emailid,contact_message} = req.body 
         const result = await uploadcontact(contact_name,contact_mobileno,contact_emailid,contact_message);
-              if (result && result.affectedRows === 1) {
+          if (result && result.affectedRows === 1) {
              return res.status(200).json({
              response: "success",
              response_code: 200,
